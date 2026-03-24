@@ -45,7 +45,7 @@ const Footer = () => {
 // Inline styles
 const footerContainer = {
   backgroundColor: '#151a1886',
-  color: '#ffffffff',
+  color: ' #ffffffff',
   padding: '40px 20px 20px 20px',
   fontFamily: 'Arial, sans-serif',
 };
